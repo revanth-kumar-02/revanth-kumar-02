@@ -9,104 +9,60 @@
 </p>
 
 <!-- Hero Banner -->
-<img src="./assets/hero.svg" alt="Hi, I'm Revanth" width="100%" />
+<img src="./assets/hero.png" alt="Hi, I'm Revanth" width="100%" />
 
 <br/><br/>
 
-<!-- Row 1: Tech Stack + GitHub Streak -->
+<!-- Row 1: Tech Stack + GitHub Streak (borderless side-by-side) -->
 <a id="tech-stack"></a>
 <a id="streak"></a>
-<table>
-  <tr>
-    <td width="60%" valign="middle" align="center">
-      <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
-    </td>
-    <td width="40%" valign="middle" align="center">
-      <img
-        src="https://streak-stats.demolab.com?user=revanth-kumar-02&theme=dark&background=120C24&border=6B21A8&border_radius=14&ring=A855F7&fire=F97316&currStreakLabel=C084FC&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_total_contributions=false"
-        alt="GitHub Streak"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="58%" align="top" />
+  &nbsp;
+  <img
+    src="https://streak-stats.demolab.com?user=revanth-kumar-02&theme=dark&background=120C24&border=6B21A8&border_radius=14&ring=A855F7&fire=F97316&currStreakLabel=C084FC&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_total_contributions=false"
+    alt="GitHub Streak"
+    width="39%"
+    align="top"
+  />
+</p>
 
 <br/>
 
-<!-- Row 2: Featured Projects (3x2 Bento Grid) -->
+<!-- Row 2: Featured Projects (3x2 borderless bento grid) -->
 <a id="featured-projects"></a>
-<table>
-  <tr>
-    <td colspan="3" align="left">
-      <strong>Featured Projects</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/relearn.ai">
-        <img src="./assets/project-relearn.svg" alt="relearn.ai" width="100%" />
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/Gradely">
-        <img src="./assets/project-gradely.svg" alt="Gradely" width="100%" />
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/Learn-Station">
-        <img src="./assets/project-learnstation.svg" alt="LearnStation" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/Github-Companion">
-        <img src="./assets/project-github-companion.svg" alt="GitHub Companion" width="100%" />
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/Acadex">
-        <img src="./assets/project-acadex.svg" alt="Acadex" width="100%" />
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://github.com/revanth-kumar-02/ResolverHub">
-        <img src="./assets/project-resolverhub.svg" alt="ResolverHub" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="left"><strong>Featured Projects</strong></p>
+
+<p align="center">
+  <a href="https://github.com/revanth-kumar-02/relearn.ai"><img src="./assets/project-relearn.svg" alt="relearn.ai" width="32%" /></a>
+  &nbsp;
+  <a href="https://github.com/revanth-kumar-02/Gradely"><img src="./assets/project-gradely.svg" alt="Gradely" width="32%" /></a>
+  &nbsp;
+  <a href="https://github.com/revanth-kumar-02/Learn-Station"><img src="./assets/project-learnstation.svg" alt="LearnStation" width="32%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/revanth-kumar-02/Github-Companion"><img src="./assets/project-github-companion.svg" alt="GitHub Companion" width="32%" /></a>
+  &nbsp;
+  <a href="https://github.com/revanth-kumar-02/Acadex"><img src="./assets/project-acadex.svg" alt="Acadex" width="32%" /></a>
+  &nbsp;
+  <a href="https://github.com/revanth-kumar-02/ResolverHub"><img src="./assets/project-resolverhub.svg" alt="ResolverHub" width="32%" /></a>
+</p>
 
 <br/>
 
 <!-- Row 3: About Me + Quote + Let's Connect -->
 <a id="about-me"></a>
-<table>
-  <tr>
-    <td width="36%" valign="middle" align="center">
-      <img src="./assets/about.svg" alt="About Me" width="100%" />
-    </td>
-    <td width="32%" valign="middle" align="center">
-      <img src="./assets/quote.svg" alt="Quote" width="100%" />
-    </td>
-    <td width="32%" valign="middle" align="center">
-      <strong>Let's Connect</strong><br/><br/>
-      <a href="https://github.com/revanth-kumar-02">
-        <img src="https://img.shields.io/badge/GitHub-120C24?style=for-the-badge&logo=github&logoColor=C084FC" alt="GitHub" />
-      </a>
-      <a href="https://www.linkedin.com/in/revanth-kumar-02">
-        <img src="https://img.shields.io/badge/LinkedIn-120C24?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
-      </a>
-      <br/>
-      <a href="https://imrevanth.netlify.app/">
-        <img src="https://img.shields.io/badge/Portfolio-120C24?style=for-the-badge&logo=netlify&logoColor=34D399" alt="Portfolio" />
-      </a>
-      <a href="mailto:revanthp0201@gmail.com">
-        <img src="https://img.shields.io/badge/Email-120C24?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/about.svg" alt="About Me" width="36%" align="middle" />
+  &nbsp;
+  <img src="./assets/quote.svg" alt="Quote" width="31%" align="middle" />
+  &nbsp;
+  <a href="https://github.com/revanth-kumar-02"><img src="https://img.shields.io/badge/GitHub-120C24?style=for-the-badge&logo=github&logoColor=C084FC" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/revanth-kumar-02"><img src="https://img.shields.io/badge/LinkedIn-120C24?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="https://imrevanth.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-120C24?style=for-the-badge&logo=netlify&logoColor=34D399" alt="Portfolio" /></a>
+  <a href="mailto:revanthp0201@gmail.com"><img src="https://img.shields.io/badge/Email-120C24?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" /></a>
+</p>
 
 <br/>
 
