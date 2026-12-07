@@ -85,6 +85,6 @@
 <br/><br/>
 
 <!-- Footer -->
-<img src="./assets/footer.svg" alt="Footer" width="100%" />
+<img src="./assets/footer.png" alt="Footer" width="100%" />
 
 </div>
