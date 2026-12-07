@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="140" viewBox="0 0 290 140" fill="none">
+  <rect x="1" y="1" width="288" height="138" rx="14" fill="#120C24" stroke="#6B21A8" stroke-width="1.5"/>
+  <rect x="16" y="16" width="28" height="28" rx="7" fill="#2E1065" stroke="#A855F7" stroke-width="1"/>
+  <text x="30" y="34" text-anchor="middle" fill="#E9D5FF" font-family="monospace" font-size="13" font-weight="700">GR</text>
+  <text x="54" y="35" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Gradely</text>
+  <text x="262" y="32" fill="#C084FC" font-family="monospace" font-size="14">↗</text>
+  <text x="16" y="64" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">Room-based collaborative</text>
+  <text x="16" y="81" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">evaluation platform for teams.</text>
+  <rect x="16" y="100" width="84" height="22" rx="11" fill="#1D1238" stroke="#6B21A8" stroke-width="1"/>
+  <text x="58" y="115" text-anchor="middle" fill="#E9D5FF" font-family="-apple-system, sans-serif" font-size="10.5">JavaScript</text>
+  <rect x="108" y="100" width="76" height="22" rx="11" fill="#1D1238" stroke="#6B21A8" stroke-width="1"/>
+  <text x="146" y="115" text-anchor="middle" fill="#E9D5FF" font-family="-apple-system, sans-serif" font-size="10.5">Real-Time</text>
+</svg>

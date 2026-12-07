@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="165" viewBox="0 0 320 165" fill="none">
+  <rect x="1" y="1" width="318" height="163" rx="14" fill="#120C24" stroke="#6B21A8" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">About Me</text>
+  <circle cx="24" cy="60" r="3" fill="#A855F7"/>
+  <text x="36" y="64" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">Computer Science student (2nd Year)</text>
+  <circle cx="24" cy="86" r="3" fill="#A855F7"/>
+  <text x="36" y="90" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">Builds full-stack &amp; AI-powered products</text>
+  <circle cx="24" cy="112" r="3" fill="#A855F7"/>
+  <text x="36" y="116" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">Experienced with web, mobile &amp; CLI tools</text>
+  <circle cx="24" cy="138" r="3" fill="#A855F7"/>
+  <text x="36" y="142" fill="#CBD5E1" font-family="-apple-system, sans-serif" font-size="12">Explores AI agents &amp; local LLM systems</text>
+</svg>
