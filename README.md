@@ -51,27 +51,36 @@
 
 <br/>
 
-<!-- Row 3: About Me + Quote + Let's Connect -->
+<!-- Row 3: About Me + Quote -->
 <a id="about-me"></a>
 <p align="center">
-  <img src="./assets/about.svg" alt="About Me" width="36%" align="middle" />
+  <img src="./assets/about.svg" alt="About Me" width="48%" align="top" />
   &nbsp;
-  <img src="./assets/quote.svg" alt="Quote" width="31%" align="middle" />
-  &nbsp;
+  <img src="./assets/quote.svg" alt="Quote" width="44%" align="top" />
+</p>
+
+<!-- Let's Connect -->
+<p align="center">
   <a href="https://github.com/revanth-kumar-02"><img src="https://img.shields.io/badge/GitHub-120C24?style=for-the-badge&logo=github&logoColor=C084FC" alt="GitHub" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/revanth-kumar-02"><img src="https://img.shields.io/badge/LinkedIn-120C24?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  &nbsp;
   <a href="https://imrevanth.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-120C24?style=for-the-badge&logo=netlify&logoColor=34D399" alt="Portfolio" /></a>
+  &nbsp;
   <a href="mailto:revanthp0201@gmail.com"><img src="https://img.shields.io/badge/Email-120C24?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" /></a>
 </p>
 
 <br/>
 
 <!-- Row 4: Contribution Activity -->
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=revanth-kumar-02&bg_color=120C24&color=C084FC&line=A855F7&point=F0ABFC&area=true&hide_border=false&border_color=6B21A8&title_color=F8FAFC"
-  alt="Contribution Activity"
-  width="100%"
-/>
+<p align="left"><strong>Contribution Activity</strong></p>
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/7E22CE/revanth-kumar-02"
+    alt="Contribution Activity"
+    width="100%"
+  />
+</p>
 
 <br/><br/>
 
