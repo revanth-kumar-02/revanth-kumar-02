@@ -48,9 +48,7 @@
 
 <p align="left"><strong>Contribution Activity</strong></p>
 <p align="center">
-  <img src="https://ghchart.rshah.org/7E22CE/revanth-kumar-02" alt="Contribution Activity" width="100%" />
+  <img src="https://ghchart.rshah.org/7E22CE/revanth-kumar-02" alt="Contribution Activity" width="100%" /><img src="./assets/footer.png" alt="Footer" width="100%" />
 </p>
-
-<img src="./assets/footer.png" alt="Footer" width="100%" />
 
 </div>
