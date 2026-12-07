@@ -63,7 +63,7 @@
 <p align="center">
   <a href="https://github.com/revanth-kumar-02"><img src="https://img.shields.io/badge/GitHub-120C24?style=for-the-badge&logo=github&logoColor=C084FC" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/revanth-kumar-02"><img src="https://img.shields.io/badge/LinkedIn-120C24?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/revanth-kumar02"><img src="https://img.shields.io/badge/LinkedIn-120C24?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://imrevanth.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-120C24?style=for-the-badge&logo=netlify&logoColor=34D399" alt="Portfolio" /></a>
   &nbsp;
