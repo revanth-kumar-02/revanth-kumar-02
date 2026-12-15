@@ -70,17 +70,51 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-## Selected Creations
+<sub><code>// SELECTED CREATIONS</code></sub>
 
-A few things I've been building.
+## Things I've Built.
 
-| Project | Description |
-|:--|:--|
-| **ReLearn.ai** | An AI-powered learning experience designed to make learning more interactive and accessible. |
-| **Miee** | A music application exploring local playback and online music discovery. |
-| **ContestMate** | A project focused on competitive programming and coding contests. |
-| **Class** | An academic platform for organizing and sharing student resources and information. |
-| **GitHub Companion** | A developer-focused companion for exploring GitHub workflows and information. |
+A selection of projects that turn ideas into real, usable products. &nbsp;·&nbsp; <sub><code>05 PROJECTS</code></sub>
+
+---
+
+### <code>01</code> &nbsp; **ReLearn.ai** &nbsp; <sup><code>FLAGSHIP</code></sup>
+
+An AI-powered learning experience designed to make learning more interactive and accessible.
+
+<sub><code>AI · LLM · WEB</code></sub>
+
+---
+
+### <code>02</code> &nbsp; **Miee**
+
+A music application exploring local playback and online music discovery.
+
+<sub><code>FLUTTER · MUSIC · APP</code></sub>
+
+---
+
+### <code>03</code> &nbsp; **ContestMate**
+
+A project focused on competitive programming and coding contests.
+
+<sub><code>WEB · CP · TOOLS</code></sub>
+
+---
+
+### <code>04</code> &nbsp; **Class**
+
+An academic platform for organizing and sharing student resources and information.
+
+<sub><code>FLUTTER · SUPABASE · APP</code></sub>
+
+---
+
+### <code>05</code> &nbsp; **GitHub Companion**
+
+A developer-focused companion for exploring GitHub workflows and information.
+
+<sub><code>GITHUB · API · DEVTOOLS</code></sub>
 
 ---
 
