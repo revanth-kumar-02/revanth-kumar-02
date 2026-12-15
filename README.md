@@ -97,6 +97,14 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
+### Open to Collaborate.
+
+Interested in building impactful products, exploring AI, or working on open-source projects. Let's create something meaningful together.
+
+[**Get in Touch ↗**](mailto:revanthp0201@gmail.com)
+
+---
+
 <p align="center">
   <sub><code>// FIND ME ELSEWHERE</code></sub>
 </p>
@@ -117,4 +125,8 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 <p align="center">
   <sub><em>Thanks for stopping by. There's always more to explore.</em></sub>
+</p>
+
+<p align="center">
+  <img src="assets/footer-mountains.svg" width="100%" alt="Monochrome mountain landscape" />
 </p>

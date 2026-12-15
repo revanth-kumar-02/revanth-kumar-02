@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <rect width="1200" height="180" fill="#0A0A0A"/>
+  <!-- Subtle stars -->
+  <circle cx="140" cy="36" r="1" fill="#52525B"/>
+  <circle cx="310" cy="24" r="1.2" fill="#71717A"/>
+  <circle cx="520" cy="42" r="1" fill="#52525B"/>
+  <circle cx="760" cy="28" r="1.2" fill="#71717A"/>
+  <circle cx="940" cy="38" r="1" fill="#52525B"/>
+  <circle cx="1080" cy="22" r="1" fill="#71717A"/>
+  <!-- Distant ridge -->
+  <path d="M0 140 L160 88 L290 118 L470 72 L650 112 L840 68 L1010 108 L1200 78 L1200 180 L0 180 Z" fill="#141416"/>
+  <!-- Mid ridge -->
+  <path d="M0 152 L120 112 L260 134 L420 96 L590 132 L760 92 L950 128 L1110 102 L1200 124 L1200 180 L0 180 Z" fill="#1C1C1F"/>
+  <!-- Foreground ridge -->
+  <path d="M0 164 L180 132 L340 150 L530 122 L710 148 L890 126 L1060 148 L1200 136 L1200 180 L0 180 Z" fill="#27272A"/>
+  <line x1="0" y1="179.5" x2="1200" y2="179.5" stroke="#27272A" stroke-width="1"/>
+</svg>
