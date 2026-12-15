@@ -9,25 +9,24 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <h3>Hey, I'm Revanth.</h3>
-      <p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
-      <p><sub><strong>THE INTRODUCTION</strong></sub><br/>
-      Exploring the universe of technology, one experiment at a time. I'm fascinated by the <strong>intersection of creativity and engineering</strong> — where unconventional ideas meet code and turn into something real.</p>
-      <p><sub><strong>WHAT DRIVES ME</strong></sub><br/>
-      I enjoy building interesting things, <strong>experimenting with AI</strong>, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
-      <p>Currently pursuing <strong>Computer Science</strong>, while spending most of my time somewhere between an interesting idea and its implementation.</p>
-      <blockquote>
-        <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
-      </blockquote>
-    </td>
-    <td width="35%" valign="middle" align="center">
-      <img src="assets/about-artwork.gif" width="280" alt="Create with no limitations" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/about-artwork.gif" width="320" alt="Create with no limitations" />
+</p>
+
+<h3>Hey, I'm Revanth.</h3>
+<p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
+
+<p><sub><strong>THE INTRODUCTION</strong></sub><br/>
+Exploring the universe of technology, one experiment at a time. I'm fascinated by the <strong>intersection of creativity and engineering</strong> — where unconventional ideas meet code and turn into something real.</p>
+
+<p><sub><strong>WHAT DRIVES ME</strong></sub><br/>
+I enjoy building interesting things, <strong>experimenting with AI</strong>, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
+
+<p>Currently pursuing <strong>Computer Science</strong>, while spending most of my time somewhere between an interesting idea and its implementation.</p>
+
+<blockquote>
+  <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
+</blockquote>
 
 ---
 
