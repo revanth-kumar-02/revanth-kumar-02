@@ -9,17 +9,19 @@
 
 ## About Me
 
-<img align="right" width="300" src="assets/about.jpg" alt="Create with no limitations" />
+<img align="right" width="320" src="assets/about.gif" alt="Create with no limitations" />
 
-Hey, I'm **Revanth**.
+<p>Hey, I'm <strong>Revanth</strong>.</p>
 
-Exploring the universe of technology, one experiment at a time. I'm fascinated by the intersection of creativity and engineering — where unconventional ideas meet code and turn into something real.
+<p>Exploring the universe of technology, one experiment at a time. I'm fascinated by the intersection of creativity and engineering — where unconventional ideas meet code and turn into something real.</p>
 
-I enjoy building interesting things, experimenting with AI, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.
+<p>I enjoy building interesting things, experimenting with AI, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
 
-Currently pursuing Computer Science, while spending most of my time somewhere between an interesting idea and its implementation.
+<p>Currently pursuing Computer Science, while spending most of my time somewhere between an interesting idea and its implementation.</p>
 
-**Exploring ideas. Experimenting with technology. Building things that matter.**
+<blockquote>
+  <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
+</blockquote>
 
 <br clear="right"/>
 
