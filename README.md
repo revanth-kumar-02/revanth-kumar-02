@@ -78,7 +78,7 @@ A selection of projects that turn ideas into real, usable products. &nbsp;·&nbs
 
 ---
 
-### <code>01</code> &nbsp; **ReLearn.ai** &nbsp; <sup><code>FLAGSHIP</code></sup>
+### <code>01</code> &nbsp; <img src="assets/icons/relearn.svg" width="28" height="28" align="absmiddle" /> &nbsp; **ReLearn.ai** &nbsp; <sup><code>FLAGSHIP</code></sup>
 
 An AI-powered learning experience designed to make learning more interactive and accessible.
 
@@ -86,7 +86,7 @@ An AI-powered learning experience designed to make learning more interactive and
 
 ---
 
-### <code>02</code> &nbsp; **Miee**
+### <code>02</code> &nbsp; <img src="assets/icons/miee.svg" width="28" height="28" align="absmiddle" /> &nbsp; **Miee**
 
 A music application exploring local playback and online music discovery.
 
@@ -94,7 +94,7 @@ A music application exploring local playback and online music discovery.
 
 ---
 
-### <code>03</code> &nbsp; **ContestMate**
+### <code>03</code> &nbsp; <img src="assets/icons/contestmate.svg" width="28" height="28" align="absmiddle" /> &nbsp; **ContestMate**
 
 A project focused on competitive programming and coding contests.
 
@@ -102,7 +102,7 @@ A project focused on competitive programming and coding contests.
 
 ---
 
-### <code>04</code> &nbsp; **Class**
+### <code>04</code> &nbsp; <img src="assets/icons/class.svg" width="28" height="28" align="absmiddle" /> &nbsp; **Class**
 
 An academic platform for organizing and sharing student resources and information.
 
@@ -110,7 +110,7 @@ An academic platform for organizing and sharing student resources and informatio
 
 ---
 
-### <code>05</code> &nbsp; **GitHub Companion**
+### <code>05</code> &nbsp; <img src="assets/icons/github-companion.svg" width="28" height="28" align="absmiddle" /> &nbsp; **GitHub Companion**
 
 A developer-focused companion for exploring GitHub workflows and information.
 
