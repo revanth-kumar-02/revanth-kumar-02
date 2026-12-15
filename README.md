@@ -5,12 +5,6 @@
 
 <h2 align="center">Somewhere between curiosity and creation.</h2>
 
-<p align="center">
-  <a href="https://github.com/revanth-kumar-02">
-    <img src="https://img.shields.io/badge/GitHub-Profile-ffffff?style=flat-square&logo=github&logoColor=black"/>
-  </a>
-</p>
-
 ---
 
 ## About Me
