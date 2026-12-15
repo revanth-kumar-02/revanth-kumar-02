@@ -97,25 +97,19 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-### Open to Collaborate.
+<sub><code>// FIND ME ELSEWHERE</code></sub>
 
-Interested in building impactful products, exploring AI, or working on open-source projects. Let's create something meaningful together.
+## Let's Connect.
+
+Have an idea, an opportunity, or just want to talk tech? My inbox is open.
 
 <p>
   <a href="mailto:revanthp0201@gmail.com">
-    <img src="assets/get-in-touch-btn.svg" width="168" alt="Get in Touch"/>
+    <img src="assets/send-email-btn.svg" width="200" alt="Send me an email"/>
   </a>
 </p>
 
----
-
-<p align="center">
-  <sub><code>// FIND ME ELSEWHERE</code></sub>
-</p>
-
-<h2 align="center">Let's Connect</h2>
-
-<p align="center">
+<p>
   <a href="https://github.com/revanth-kumar-02">
     <img src="assets/icons/social-github.svg" width="120" alt="GitHub"/>
   </a>&nbsp;
@@ -127,10 +121,8 @@ Interested in building impactful products, exploring AI, or working on open-sour
   </a>
 </p>
 
-<p align="center">
-  <sub><em>Thanks for stopping by. There's always more to explore.</em></sub>
-</p>
+<sub><em>Thanks for stopping by. There's always more to explore.</em></sub>
 
-<p align="center">
+<p>
   <img src="assets/footer-mountains.svg" width="100%" alt="Monochrome mountain landscape" />
 </p>
