@@ -9,6 +9,8 @@
 
 ## About Me
 
+<img align="right" width="300" src="assets/about.jpg" alt="Create with no limitations" />
+
 Hey, I'm **Revanth**.
 
 Exploring the universe of technology, one experiment at a time. I'm fascinated by the intersection of creativity and engineering — where unconventional ideas meet code and turn into something real.
@@ -18,6 +20,8 @@ I enjoy building interesting things, experimenting with AI, exploring new techno
 Currently pursuing Computer Science, while spending most of my time somewhere between an interesting idea and its implementation.
 
 **Exploring ideas. Experimenting with technology. Building things that matter.**
+
+<br clear="right"/>
 
 ---
 
