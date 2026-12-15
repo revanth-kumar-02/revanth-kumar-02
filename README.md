@@ -70,51 +70,11 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-<sub><code>// SELECTED CREATIONS</code></sub>
+## Selected Creations
 
-## Things I've Built.
-
-A selection of projects that turn ideas into real, usable products. &nbsp;·&nbsp; <sub><code>05 PROJECTS</code></sub>
-
----
-
-### <code>01</code> &nbsp; <img src="assets/icons/relearn.svg" width="28" height="28" align="absmiddle" /> &nbsp; **ReLearn.ai** &nbsp; <sup><code>FLAGSHIP</code></sup>
-
-An AI-powered learning experience designed to make learning more interactive and accessible.
-
-<sub><code>AI · LLM · WEB</code></sub>
-
----
-
-### <code>02</code> &nbsp; <img src="assets/icons/miee.svg" width="28" height="28" align="absmiddle" /> &nbsp; **Miee**
-
-A music application exploring local playback and online music discovery.
-
-<sub><code>FLUTTER · MUSIC · APP</code></sub>
-
----
-
-### <code>03</code> &nbsp; <img src="assets/icons/contestmate.svg" width="28" height="28" align="absmiddle" /> &nbsp; **ContestMate**
-
-A project focused on competitive programming and coding contests.
-
-<sub><code>WEB · CP · TOOLS</code></sub>
-
----
-
-### <code>04</code> &nbsp; <img src="assets/icons/class.svg" width="28" height="28" align="absmiddle" /> &nbsp; **Class**
-
-An academic platform for organizing and sharing student resources and information.
-
-<sub><code>FLUTTER · SUPABASE · APP</code></sub>
-
----
-
-### <code>05</code> &nbsp; <img src="assets/icons/github-companion.svg" width="28" height="28" align="absmiddle" /> &nbsp; **GitHub Companion**
-
-A developer-focused companion for exploring GitHub workflows and information.
-
-<sub><code>GITHUB · API · DEVTOOLS</code></sub>
+<p align="center">
+  <img src="assets/selected-creations.svg" width="100%" alt="Selected Creations - Things I've Built." />
+</p>
 
 ---
 
