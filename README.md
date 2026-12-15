@@ -92,7 +92,7 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 <p>
   <img src="https://streak-stats.demolab.com?user=revanth-kumar-02&hide_border=true&background=0A0A0A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=71717A&stroke=27272A" width="49%" alt="GitHub Streak"/>
-  <img src="https://ghchart.rshah.org/FFFFFF/revanth-kumar-02" width="38%" alt="Contribution Graph"/>
+  <img src="assets/contribution-graph.svg" width="49%" alt="Contribution Graph"/>
 </p>
 
 ---
