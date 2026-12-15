@@ -101,7 +101,11 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 Interested in building impactful products, exploring AI, or working on open-source projects. Let's create something meaningful together.
 
-[**Get in Touch ↗**](mailto:revanthp0201@gmail.com)
+<p>
+  <a href="mailto:revanthp0201@gmail.com">
+    <img src="assets/get-in-touch-btn.svg" width="168" alt="Get in Touch"/>
+  </a>
+</p>
 
 ---
 
@@ -113,13 +117,13 @@ Interested in building impactful products, exploring AI, or working on open-sour
 
 <p align="center">
   <a href="https://github.com/revanth-kumar-02">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+    <img src="assets/icons/social-github.svg" width="120" alt="GitHub"/>
+  </a>&nbsp;
   <a href="https://imrevanth.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
+    <img src="assets/icons/social-portfolio.svg" width="134" alt="Portfolio"/>
+  </a>&nbsp;
   <a href="https://www.linkedin.com/in/revanth-kumar02">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="assets/icons/social-linkedin.svg" width="128" alt="LinkedIn"/>
   </a>
 </p>
 

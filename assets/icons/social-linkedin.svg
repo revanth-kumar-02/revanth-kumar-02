@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="36" viewBox="0 0 128 36" fill="none">
+  <rect x="0.5" y="0.5" width="127" height="35" rx="4" fill="#111111" stroke="#2D2D2D"/>
+  <rect x="18" y="10.5" width="15" height="15" rx="2.5" fill="#FFFFFF"/>
+  <circle cx="22" cy="14.5" r="1.15" fill="#111111"/>
+  <rect x="21" y="17" width="2" height="5.5" fill="#111111"/>
+  <path d="M25 17H26.8V17.9C27.2 17.3 27.9 16.9 28.7 16.9C30 16.9 30.8 17.7 30.8 19.2V22.5H28.8V19.6C28.8 18.8 28.5 18.4 27.9 18.4C27.3 18.4 27 18.8 27 19.6V22.5H25V17Z" fill="#111111"/>
+  <text x="42" y="22.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5">LINKEDIN</text>
+</svg>
