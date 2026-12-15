@@ -1,6 +1,6 @@
 <!-- HERO BANNER -->
 <p align="center">
-  <img src="YOUR_HOSTED_BANNER_URL" width="100%" alt="Hello World - Revanth"/>
+  <img src="assets/hero.jpg" width="100%" alt="Hello World - Revanth"/>
 </p>
 
 <h2 align="center">Somewhere between curiosity and creation.</h2>
