@@ -81,15 +81,17 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-## GitHub Activity
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=revanth-kumar-02&show_icons=true&hide_border=true&bg_color=000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=C5D8FF&rank_icon=github" width="49%" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanth-kumar-02&layout=compact&hide_border=true&bg_color=000000&title_color=E5E7EB&text_color=9CA3AF" width="49%" alt="Top Languages"/>
+  <img src="assets/github-activity-header.svg" width="100%" alt="// GITHUB ACTIVITY - Activity, in numbers." />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=revanth-kumar-02&hide_border=true&background=000000&ring=C5D8FF&fire=C5D8FF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=777777" width="75%" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=revanth-kumar-02&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=9CA3AF&icon_color=71717A&rank_icon=github" width="49%" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanth-kumar-02&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=9CA3AF" width="49%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=revanth-kumar-02&hide_border=true&background=0A0A0A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=71717A&stroke=27272A" width="75%" alt="GitHub Streak"/>
 </p>
 
 ---

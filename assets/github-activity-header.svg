@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" fill="none">
+  <rect width="1200" height="140" fill="#0A0A0A"/>
+  <text x="48" y="48" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3">// GITHUB ACTIVITY</text>
+  <text x="48" y="96" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', Times, serif" font-size="44" font-weight="700" letter-spacing="-0.5">Activity, in numbers.</text>
+  <line x1="48" y1="126" x2="1152" y2="126" stroke="#27272A" stroke-width="1"/>
+</svg>
