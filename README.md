@@ -123,6 +123,4 @@ Have an idea, an opportunity, or just want to talk tech? My inbox is open.
 
 <sub><em>Thanks for stopping by. There's always more to explore.</em></sub>
 
-<p>
-  <img src="assets/footer.jpg" width="100%" alt="Still building. Still curious." />
-</p>
+![Then Do Better - Monochrome Mountain Landscape](assets/footer-mountains.png)
