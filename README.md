@@ -11,20 +11,21 @@
 
 <img align="right" width="280" src="assets/about-artwork.gif" alt="Create with no limitations" />
 
-<h3>Hey, I'm Revanth.</h3>
-<p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
+### Hey, I'm Revanth.
 
-<p><sub><strong>THE INTRODUCTION</strong></sub><br/>
-Exploring the universe of technology, one experiment at a time. I'm fascinated by the <strong>intersection of creativity and engineering</strong> — where unconventional ideas meet code and turn into something real.</p>
+<sub>*Somewhere between curiosity and creation.*</sub>
 
-<p><sub><strong>WHAT DRIVES ME</strong></sub><br/>
-I enjoy building interesting things, <strong>experimenting with AI</strong>, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
+<sub>**THE INTRODUCTION**</sub>
 
-<p>Currently pursuing <strong>Computer Science</strong>, while spending most of my time somewhere between an interesting idea and its implementation.</p>
+Exploring the universe of technology, one experiment at a time. I'm fascinated by the **intersection of creativity and engineering** — where unconventional ideas meet code and turn into something real.
 
-<blockquote>
-  <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
-</blockquote>
+<sub>**WHAT DRIVES ME**</sub>
+
+I enjoy building interesting things, **experimenting with AI**, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.
+
+Currently pursuing **Computer Science**, while spending most of my time somewhere between an interesting idea and its implementation.
+
+> **Exploring ideas. Experimenting with technology. Building things that matter.**
 
 <br clear="right"/>
 
