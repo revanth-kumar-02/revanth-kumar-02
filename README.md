@@ -33,40 +33,40 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ## Technologies & Tools
 
-**Languages**
+<sub>**LANGUAGES**</sub>
 
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0B0D12?style=for-the-badge&logo=python&logoColor=E6C875)
+![C](https://img.shields.io/badge/C-0B0D12?style=for-the-badge&logo=c&logoColor=E6C875)
 
-**Frontend & Mobile**
+<sub>**FRONTEND & MOBILE**</sub>
 
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-0B0D12?style=for-the-badge&logo=react&logoColor=E6C875)
+![Flutter](https://img.shields.io/badge/Flutter-0B0D12?style=for-the-badge&logo=flutter&logoColor=E6C875)
+![HTML5](https://img.shields.io/badge/HTML5-0B0D12?style=for-the-badge&logo=html5&logoColor=E6C875)
+![CSS3](https://img.shields.io/badge/CSS3-0B0D12?style=for-the-badge&logo=css3&logoColor=E6C875)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B0D12?style=for-the-badge&logo=tailwindcss&logoColor=E6C875)
 
-**Backend & Database**
+<sub>**BACKEND & DATABASE**</sub>
 
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-111111?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0B0D12?style=for-the-badge&logo=nodedotjs&logoColor=E6C875)
+![Supabase](https://img.shields.io/badge/Supabase-0B0D12?style=for-the-badge&logo=supabase&logoColor=E6C875)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0D12?style=for-the-badge&logo=postgresql&logoColor=E6C875)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0B0D12?style=for-the-badge&logo=fastapi&logoColor=E6C875)
 
-**AI & Integration**
+<sub>**AI & INTEGRATION**</sub>
 
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-111111?style=flat-square&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-111111?style=flat-square&logo=googlegemini&logoColor=white)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-111111?style=flat-square&logo=probot&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-0B0D12?style=for-the-badge&logo=openai&logoColor=E6C875)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0B0D12?style=for-the-badge&logo=googlegemini&logoColor=E6C875)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-0B0D12?style=for-the-badge&logo=probot&logoColor=E6C875)
 
-**Tools & Workflow**
+<sub>**TOOLS & WORKFLOW**</sub>
 
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-111111?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-111111?style=flat-square&logo=windowsterminal&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0B0D12?style=for-the-badge&logo=git&logoColor=E6C875)
+![GitHub](https://img.shields.io/badge/GitHub-0B0D12?style=for-the-badge&logo=github&logoColor=E6C875)
+![VS Code](https://img.shields.io/badge/VS_Code-0B0D12?style=for-the-badge&logo=visualstudiocode&logoColor=E6C875)
+![Postman](https://img.shields.io/badge/Postman-0B0D12?style=for-the-badge&logo=postman&logoColor=E6C875)
+![Figma](https://img.shields.io/badge/Figma-0B0D12?style=for-the-badge&logo=figma&logoColor=E6C875)
+![OpenCode](https://img.shields.io/badge/OpenCode-0B0D12?style=for-the-badge&logo=windowsterminal&logoColor=E6C875)
 
 ---
 
