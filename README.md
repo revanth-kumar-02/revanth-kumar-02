@@ -9,30 +9,29 @@
 
 ## About Me
 
-<img align="right" width="320" src="assets/about.gif" alt="Create with no limitations" />
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <h3>Hey, I'm Revanth.</h3>
+      <p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
 
-<h3>Hey, I'm Revanth.</h3>
-<p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
+      <p><sub><strong>THE INTRODUCTION</strong></sub><br/>
+      Exploring the universe of technology, one experiment at a time. I'm fascinated by the <strong>intersection of creativity and engineering</strong> — where unconventional ideas meet code and turn into something real.</p>
 
-<br/>
+      <p><sub><strong>WHAT DRIVES ME</strong></sub><br/>
+      I enjoy building interesting things, <strong>experimenting with AI</strong>, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
 
-<p><sub><strong>THE INTRODUCTION</strong></sub></p>
-<p>Exploring the universe of technology, one experiment at a time. I'm fascinated by the <strong>intersection of creativity and engineering</strong> — where unconventional ideas meet code and turn into something real.</p>
+      <p>Currently pursuing <strong>Computer Science</strong>, while spending most of my time somewhere between an interesting idea and its implementation.</p>
 
-<br/>
-
-<p><sub><strong>WHAT DRIVES ME</strong></sub></p>
-<p>I enjoy building interesting things, <strong>experimenting with AI</strong>, exploring new technologies, and figuring out what's possible beyond the familiar. From developing applications to bringing random ideas to life, I'm always drawn to the process of creating, experimenting, and discovering something new.</p>
-
-<p>Currently pursuing <strong>Computer Science</strong>, while spending most of my time somewhere between an interesting idea and its implementation.</p>
-
-<br/>
-
-<blockquote>
-  <h4><strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong></h4>
-</blockquote>
-
-<br clear="right"/>
+      <blockquote>
+        <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
+      </blockquote>
+    </td>
+    <td width="35%" valign="top" align="center">
+      <img src="assets/about.gif" width="100%" alt="Create with no limitations" />
+    </td>
+  </tr>
+</table>
 
 ---
 
