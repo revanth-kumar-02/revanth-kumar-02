@@ -9,7 +9,7 @@
 
 ## About Me
 
-<img align="right" width="270" src="assets/about.gif" alt="Create with no limitations" />
+<img align="right" width="340" src="assets/about.gif" alt="Create with no limitations" />
 
 <h3>Hey, I'm Revanth.</h3>
 <p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
