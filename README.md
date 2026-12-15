@@ -70,10 +70,13 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-## Selected Creations
-
 <p align="center">
-  <img src="assets/selected-creations.svg" width="100%" alt="Selected Creations - Things I've Built." />
+  <img src="assets/selected-creations-header.svg" width="100%" alt="// SELECTED CREATIONS - Things I've Built." /><br/>
+  <a href="https://github.com/revanth-kumar-02/relearn.ai"><img src="assets/relearn-row.svg" width="100%" alt="01 ReLearn.ai - FLAGSHIP" /></a><br/>
+  <a href="https://github.com/revanth-kumar-02/Miee-music-player"><img src="assets/miee-row.svg" width="100%" alt="02 Miee" /></a><br/>
+  <a href="https://github.com/revanth-kumar-02/ContestMate"><img src="assets/contestmate-row.svg" width="100%" alt="03 ContestMate" /></a><br/>
+  <a href="https://github.com/revanth-kumar-02?tab=repositories"><img src="assets/class-row.svg" width="100%" alt="04 Class" /></a><br/>
+  <a href="https://github.com/revanth-kumar-02/Github-Companion"><img src="assets/github-companion-row.svg" width="100%" alt="05 GitHub Companion" /></a>
 </p>
 
 ---
