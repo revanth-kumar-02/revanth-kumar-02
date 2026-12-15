@@ -9,9 +9,7 @@
 
 ## About Me
 
-<p align="center">
-  <img src="assets/about-artwork.gif" width="320" alt="Create with no limitations" />
-</p>
+<img align="right" width="280" src="assets/about-artwork.gif" alt="Create with no limitations" />
 
 <h3>Hey, I'm Revanth.</h3>
 <p><sub><em>Somewhere between curiosity and creation.</em></sub></p>
@@ -27,6 +25,8 @@ I enjoy building interesting things, <strong>experimenting with AI</strong>, exp
 <blockquote>
   <strong>Exploring ideas. Experimenting with technology. Building things that matter.</strong>
 </blockquote>
+
+<br clear="right"/>
 
 ---
 
