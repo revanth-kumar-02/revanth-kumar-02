@@ -97,20 +97,24 @@ Currently pursuing **Computer Science**, while spending most of my time somewher
 
 ---
 
-## Let's Connect
+<p align="center">
+  <sub><code>// FIND ME ELSEWHERE</code></sub>
+</p>
+
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">
   <a href="https://github.com/revanth-kumar-02">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://imrevanth.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/revanth-kumar02">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by. There's always more to explore.</sub>
+  <sub><em>Thanks for stopping by. There's always more to explore.</em></sub>
 </p>
